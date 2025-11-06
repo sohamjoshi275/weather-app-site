@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>Top 4 Cities of India</h1>
+
+  <div class="cards">
+    <div *ngFor="let city of cities; let i = index" class="card">
+      <h2 style="color: #1b4d89;">{{ city }} Weather</h2>
+
+      <div *ngIf="loading[i]" class="loader">Updating...</div>
+
+      <div *ngIf="!loading[i]">
+        <p>Temperature: {{ cityData[i]?.temp }}°C</p>
+        <p>Humidity: {{ cityData[i]?.humidity }}%</p>
+        <p>Condition: {{ cityData[i]?.condition }}</p>
+      </div>
+    </div>
+  </div>
+</div>

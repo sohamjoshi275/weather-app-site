@@ -1,0 +1,11 @@
+<div class="global-weather">
+  <h3>Global Climate Summary</h3>
+
+  <div *ngIf="loading" class="loader">Updating...</div>
+
+  <div *ngIf="!loading && globalData">
+    <p>Average Temperature: {{ globalData.avgTemp }}</p>
+    <p>Average Humidity: {{ globalData.avgHumidity }}</p>
+    <p>Climate Trend: {{ globalData.climateTrend }}</p>
+  </div>
+</div>

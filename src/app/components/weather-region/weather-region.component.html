@@ -1,0 +1,11 @@
+<div class="weather-card">
+  <h3>{{ region }} Weather</h3>
+
+  <div *ngIf="loading" class="loader">Updating...</div>
+
+  <div *ngIf="!loading && weatherData">
+    <p>Temperature: {{ weatherData.temperature }}</p>
+    <p>Humidity: {{ weatherData.humidity }}</p>
+    <p>Condition: {{ weatherData.condition }}</p>
+  </div>
+</div>
